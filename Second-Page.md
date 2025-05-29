@@ -20,4 +20,4 @@ I have experience in developing different programs related to utilities and hack
 
 If you want to see more of our projects, not just mine in general but from other collaborators and acquaintances, you can visit the [Team FGLW](https://teamfglw.unaux.com) website, where we will be uploading several of our projects which you can provide your opinion about.
 
-[Next Page >>](https://link-to-next-page.com)
+[Next Page >>](https://github.com/ondarion-t/TheAxoloth/wiki)
